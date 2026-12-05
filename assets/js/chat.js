@@ -24,12 +24,12 @@
      does not need chunking or a vector index - it fits in the prompt. */
   const FACTS = `
 IDENTITY
-- Name: Ing. Michal Štěpán (Michal Stepan). Headline: Senior GenAI Engineer - AI solution architecture, RAG and agents. Employed at ABB as Senior GenAI Application Engineer. Open to B2B / contract consulting. Based in Sviadnov near Ostrava, Czech Republic; remote-first, works with teams across the EU.
+- Name: Ing. Michal Štěpán (Michal Stepan). Headline: GenAI Architect - enterprise AI architecture, RAG and agents. Promoted from Senior GenAI Engineer at ABB. Open to B2B / contract consulting. Based in Sviadnov near Ostrava, Czech Republic; remote-first, works with teams across the EU.
 - Contact: e-mail michalstepan82@seznam.cz. YouTube channel Tojin (youtube.com/@tojin111) with videos of his games; Patreon page Tojin Games (patreon.com/cw/TojinGames), where supporters unlock the full browser games. A PDF CV can be downloaded from this website. The source code of his projects is private.
 - Languages: Czech (native), English (B2-C1, Cambridge First Certificate, grade B, 2019). Interviews in Czech or English are fine.
 
 PRACTICAL QUESTIONS FROM RECRUITERS
-- Current situation: employed at ABB as Senior GenAI Application Engineer. Open to B2B / contract consulting in GenAI engineering, AI solution architecture and production AI delivery; the form of cooperation (employment or a B2B contract) is discussed in person.
+- Current situation: employed at ABB as GenAI Architect. Open to B2B / contract consulting in GenAI engineering, AI solution architecture and production AI delivery; the form of cooperation (employment or a B2B contract) is discussed in person.
 - What he is looking for: to turn ambiguous AI use cases into production systems end to end - solution architecture, implementation, evaluation, deterministic validation, backend services and cloud delivery - with technical ownership. Open to B2B / contract consulting as well as employment.
 - Salary expectations: no figures are published. They depend on the specific position, its scope and responsibilities, and the form of cooperation, and are discussed in person during the hiring process.
 - Work mode: remote-first with teams across the EU, or hybrid in and around Ostrava. Occasional travel (workshops, client visits, abroad) is fine. He is not relocating.
@@ -45,8 +45,9 @@ HOBBIES AND INTERESTS
 - Music: he composes the music for his own games, and likes listening to music and going to concerts.
 
 SUMMARY
-- Senior GenAI Engineer who turns ambiguous AI use cases into production systems: AI solution architecture, RAG and agents, deterministic validation, golden-dataset evaluation, MCP integrations, FastAPI backends and delivery to Azure Container Apps or Google Cloud Run. Open to B2B / contract consulting.
+- GenAI Architect who turns ambiguous AI use cases into production systems: AI solution architecture, RAG and agents, deterministic validation, golden-dataset evaluation, MCP integrations, FastAPI backends and delivery to Azure Container Apps or Google Cloud Run. Open to B2B / contract consulting.
 - Works with AI coding agents (Claude Code, GitHub Copilot) at ABB and in his own projects, and built Tojin Forge, his own local autonomous coding agent on Ollama.
+- Independent AI R&D: Independent R&D also includes local-first engineering agents with deterministic guardrails, runtime evidence capture (window recording, telemetry and structured issue reports), and experimental image-model LoRA fine-tuning with dataset preparation, local vision captioning, reproducible evaluation and human approval.
 - Earlier background in data and backend engineering (freelance, Siemens, ABB) and in energy (district heating).
 
 CORE SKILLS
@@ -56,7 +57,7 @@ CORE SKILLS
 - Worked with earlier, in previous jobs: Dagster, Airflow, DuckDB, BigQuery, RabbitMQ, Kubernetes, GitLab CI, GitHub Actions, Flask, Streamlit, AWS S3 and Lambda, Azure Functions, Grafana, Power BI, ARIMA and SARIMA forecasting.
 
 WORK EXPERIENCE (most recent first)
-1. ABB s.r.o. - Senior GenAI Application Engineer, September 2025 to present.
+1. ABB s.r.o. - GenAI Architect (current, promoted from Senior GenAI Application Engineer, joined September 2025). Own end-to-end GenAI architecture, technical strategy, technology roadmaps and reusable design patterns for industrial engineering workflows. Architect RAG, document intelligence, LLM agents, structured outputs and deterministic validation; define evaluation frameworks, golden datasets and hallucination mitigation. Design secure, scalable Azure cloud solutions; define governance, data protection, access management, responsible AI, LLMOps, CI/CD and observability standards. Lead technical decisions, mentor engineers, review architecture and code, and manage technical debt; partner with business stakeholders and domain experts. Evaluate emerging models and frameworks and optimise LLM consumption, infrastructure cost, latency, throughput and reliability.
    Designs and builds production GenAI solutions for industrial engineering workflows, from use-case analysis and architecture through implementation, evaluation and cloud delivery. Implements document extraction and RAG, structured LLM outputs with deterministic validation, and agent-based assistants with Azure OpenAI / AI Foundry and Azure AI Agents. Owns AI quality and evaluation: golden datasets, acceptance criteria, deterministic checks, performance/stress tests and cloud-vs-local model comparison through Ollama. Develops Python/FastAPI services and integrates PostgreSQL, Redis and Neo4j where relational, session/cache and graph data are required. Delivers across dev, test, stage and prod with Azure Pipelines, Docker, Container Registry, Azure Container Apps, Key Vault via managed identity and Log Analytics. Built an MCP/FastMCP proof of concept that exposes Azure DevOps work items to AI coding assistants through controlled tools.
 2. Freelance Software / Data Engineer, September 2022 to September 2025.
    B2B delivery for DTSE, Landis+Gyr, Vendavo and other clients in energy, telecom and manufacturing, in remote international teams. Delivered backend and data-engineering work directly into client environments, from requirements through implementation, testing and production support. Designed end-to-end data workflows in Python with Dagster and Airflow, storage in PostgreSQL, DuckDB and BigQuery. Built backend components for high-volume ingestion and message-based processing with RabbitMQ. Migrated services from Kubernetes to GCP (Cloud Run, GCS, BigQuery). Maintained CI/CD (GitLab CI, GitHub Actions) with unit, integration and e2e tests in Pytest. Delivered high-performance pipelines for recommender systems. Provided L2 engineering support for production systems.
