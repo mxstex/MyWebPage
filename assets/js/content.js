@@ -299,7 +299,7 @@ window.DATA = {
   skills: [
     {
       title: { en: "GenAI & LLM applications", cs: "GenAI a LLM aplikace" },
-      items: ["Azure OpenAI / AI Foundry", "Azure AI Agents", "RAG / retrieval (Azure AI Search, ChromaDB)", "Document Intelligence", "Structured outputs", "LLM + deterministic rules", "Golden datasets & evaluation", "Model Context Protocol (MCP) / FastMCP", "LLM agents on local models (Ollama)", "pgvector memory", "Claude Code", "GitHub Copilot"],
+      items: ["Enterprise AI architecture", "Technical strategy", "AI governance", "LLMOps", "Model and cost optimisation", "Azure OpenAI / AI Foundry", "Azure AI Agents", "RAG / retrieval (Azure AI Search, ChromaDB)", "Document Intelligence", "Structured outputs", "LLM + deterministic rules", "Golden datasets & evaluation", "Model Context Protocol (MCP) / FastMCP", "LLM agents on local models (Ollama)", "pgvector memory", "Claude Code", "GitHub Copilot"],
     },
     {
       title: { en: "Cloud & delivery", cs: "Cloud a nasazení" },
@@ -712,6 +712,7 @@ window.DATA = {
 
   // Newest first. The header shows the version of the first entry.
   changelog: [
+    { version: "1.11.0", date: "2026-12-05", items: { en: ["GenAI Architect promotion; expanded architecture responsibilities and independent AI R&D."], cs: ["Povýšení na GenAI Architect; rozšířené architektonické odpovědnosti a vlastní AI vývoj."] } },
     {
       version: "1.10.3",
       date: "2026-10-03",
