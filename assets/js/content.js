@@ -37,7 +37,7 @@ window.SITE = {
 /* ---------- static UI strings, keyed by data-i18n attributes ---------- */
 window.T = {
   en: {
-    "meta.title": "Michal Štěpán · Senior GenAI Engineer · AI Solution Architecture",
+    "meta.title": "Michal Štěpán · GenAI Architect · AI Solution Architecture",
     "meta.description": "Michal Štěpán turns ambiguous AI use cases into production systems: AI solution architecture, RAG and agents, deterministic validation, golden-dataset evaluation, MCP, FastAPI and delivery on Azure and GCP. Open to B2B / contract consulting.",
     "nav.about": "About",
     "nav.skills": "Skills",
@@ -65,7 +65,7 @@ window.T = {
     "scene.orbits": "Click the sky to launch a planet",
     "skip": "Skip to content",
 
-    "hero.kicker": "Senior GenAI Engineer · AI Solution Architecture · RAG & Agents · Python/FastAPI · Azure",
+    "hero.kicker": "GenAI Architect · AI Solution Architecture · RAG & Agents · Python/FastAPI · Azure",
     "hero.tagline": "I turn ambiguous AI use cases into production systems: solution architecture, RAG and agents, deterministic validation, evaluation, secure APIs and cloud delivery. I work end to end across architecture, backend, quality and operations.",
     "hero.b2b": "Open to B2B / contract consulting",
     "hero.cv": "Download CV (PDF)",
@@ -74,13 +74,13 @@ window.T = {
     "hero.patreon": "Patreon",
     "hero.studio": "Tojin Games · my studio",
     "hero.now.label": "Currently",
-    "hero.now.big": "Senior GenAI Application Engineer · ABB",
-    "hero.now.1": "Production GenAI solutions for industrial engineering: architecture, implementation, evaluation, delivery",
+    "hero.now.big": "GenAI Architect · ABB",
+    "hero.now.1": "Enterprise GenAI architecture, technical strategy and engineering leadership",
     "hero.now.2": "Golden-dataset evaluation plus deterministic validation",
     "hero.now.3": "FastAPI, Azure AI/OpenAI, MCP and CI/CD",
 
     "about.title": "About",
-    "about.fact1.b": "Senior GenAI Engineer",
+    "about.fact1.b": "GenAI Architect",
     "about.fact1.s": "ABB since 2025 · open to B2B / contract consulting",
     "about.fact2.b": "Production GenAI on Azure",
     "about.fact2.s": "OpenAI / AI Foundry / Agents, Container Apps, Key Vault",
@@ -88,9 +88,9 @@ window.T = {
     "about.fact3.s": "FastAPI, Pandas, Pytest, PostgreSQL, Redis, Neo4j",
     "about.fact4.b": "Tojin Games",
     "about.fact4.s": "Live products, public demos and pre-release engineering: agents, simulations, cloud",
-    "about.p1": "I turn ambiguous AI use cases into production systems. At ABB I work as a Senior GenAI Application Engineer on industrial engineering workflows, from use-case analysis and architecture through implementation, evaluation and cloud delivery: document extraction and RAG, structured LLM outputs with deterministic validation, agent-based assistants on Azure OpenAI / AI Foundry and Azure AI Agents, golden datasets and acceptance/performance tests, FastAPI services and CI/CD to Azure Container Apps with Key Vault and Log Analytics. I also build MCP integrations that let AI coding assistants work directly with team tools. I am strongest where AI must be reliable, testable and integrated into real business workflows, and I am open to B2B / contract work in GenAI engineering, AI solution architecture and production AI delivery.",
+    "about.p1": "Promoted to GenAI Architect at ABB, I own enterprise GenAI solution architecture, technical strategy, engineering leadership, governance, evaluation and Azure delivery. I combine RAG, agents, MCP and deterministic validation with domain requirements, cost and performance optimisation.",
     "about.p2": "Before that I spent three years as a freelance backend and data engineer delivering B2B directly into client environments in energy, telecom and manufacturing (DTSE, Landis+Gyr, Vendavo), and earlier built energy-management and analytics systems at Siemens and ABB. My roots are in power engineering: eight years at a district heating utility, the last ones as technical deputy leading more than fifteen people, taught me what production reliability actually means. Altogether more than fifteen years across industrial software, data, cloud and energy.",
-    "about.p3": "Outside work I run Tojin Games, a one-person engineering lab with live browser products, public YouTube demos and pre-release projects. Live science software on Google Cloud Run now includes Gravity 3D, Orbit, Ion Drive, Starforge, MyZoo, My Garden, Reactor Operator and Quantum. Jednota combines local LLM strategist, diplomat and fleet agents with deterministic validation and pgvector memory; its tactical companion is live while the core 4X and online versions continue in development. Tojin Forge is my local multi-repository coding agent, now paired with Tojin Observer for visual evidence and application guidance. Tojin Video Generator handles local storyboard-to-video workflows with Ollama and ComfyUI. The browser games share my own FastAPI authentication service with Patreon OAuth 2.0, one-time codes and short-lived RS256 JWTs. Services run on Cloud Run with Secret Manager and Terraform.",
+    "about.p3": "Outside work I run Tojin Games, a one-person engineering lab with live browser products, public YouTube demos and pre-release projects. Live science software on Google Cloud Run now includes Gravity 3D, Orbit, Ion Drive, Starforge, MyZoo, My Garden, Reactor Operator and Quantum. Jednota combines local LLM strategist, diplomat and fleet agents with deterministic validation and pgvector memory; its tactical companion is live while the core 4X and online versions continue in development. Tojin Forge is my local multi-repository coding agent, now paired with Tojin Observer for visual evidence and application guidance. Tojin Video Generator handles local storyboard-to-video workflows with Ollama and ComfyUI. The browser games share my own FastAPI authentication service with Patreon OAuth 2.0, one-time codes and short-lived RS256 JWTs. Services run on Cloud Run with Secret Manager and Terraform. Independent R&D also includes local-first engineering agents with deterministic guardrails, runtime evidence capture (window recording, telemetry and structured issue reports), and experimental image-model LoRA fine-tuning with dataset preparation, local vision captioning, reproducible evaluation and human approval.",
 
     "skills.title": "Skills",
     "skills.lead": "What I work with today, and what I have worked with before.",
@@ -165,7 +165,7 @@ window.T = {
     "changelog.open": "What's new on this site",
   },
   cs: {
-    "meta.title": "Michal Štěpán · Senior GenAI Engineer · AI Solution Architecture",
+    "meta.title": "Michal Štěpán · GenAI Architect · AI Solution Architecture",
     "meta.description": "Michal Štěpán mění nejasná AI zadání v produkční systémy: AI solution architecture, RAG a agenti, deterministická validace, evaluace na golden datasetech, MCP, FastAPI a nasazení na Azure a GCP. Otevřený B2B / kontraktové spolupráci.",
     "nav.about": "O mně",
     "nav.skills": "Dovednosti",
@@ -193,7 +193,7 @@ window.T = {
     "scene.orbits": "Klikni do oblohy a vypusť planetu",
     "skip": "Přeskočit na obsah",
 
-    "hero.kicker": "Senior GenAI Engineer · AI Solution Architecture · RAG a agenti · Python/FastAPI · Azure",
+    "hero.kicker": "GenAI Architect · AI Solution Architecture · RAG a agenti · Python/FastAPI · Azure",
     "hero.tagline": "Měním nejasná AI zadání v produkční systémy: architekturu řešení, RAG a agenty, deterministickou validaci, evaluaci, bezpečná API a cloudové nasazení. Pracuji od začátku do konce napříč architekturou, backendem, kvalitou i provozem.",
     "hero.b2b": "Otevřený B2B / kontraktové spolupráci",
     "hero.cv": "Stáhnout CV (PDF)",
@@ -202,13 +202,13 @@ window.T = {
     "hero.patreon": "Patreon",
     "hero.studio": "Tojin Games · moje studio",
     "hero.now.label": "Aktuálně",
-    "hero.now.big": "Senior GenAI Application Engineer · ABB",
-    "hero.now.1": "Produkční GenAI řešení pro průmyslové inženýrství: architektura, implementace, evaluace, nasazení",
+    "hero.now.big": "GenAI Architect · ABB",
+    "hero.now.1": "Enterprise GenAI architektura, technická strategie a vedení inženýrů",
     "hero.now.2": "Evaluace na golden datasetech plus deterministická validace",
     "hero.now.3": "FastAPI, Azure AI/OpenAI, MCP a CI/CD",
 
     "about.title": "O mně",
-    "about.fact1.b": "Senior GenAI Engineer",
+    "about.fact1.b": "GenAI Architect",
     "about.fact1.s": "ABB od roku 2025 · otevřený B2B / kontraktové spolupráci",
     "about.fact2.b": "Produkční GenAI na Azure",
     "about.fact2.s": "OpenAI / AI Foundry / Agents, Container Apps, Key Vault",
@@ -216,9 +216,9 @@ window.T = {
     "about.fact3.s": "FastAPI, Pandas, Pytest, PostgreSQL, Redis, Neo4j",
     "about.fact4.b": "Tojin Games",
     "about.fact4.s": "Živé produkty, veřejná dema a projekty před vydáním: agenti, simulace, cloud",
-    "about.p1": "Měním nejasná AI zadání v produkční systémy. V ABB pracuji jako Senior GenAI Application Engineer na průmyslových inženýrských workflow, od analýzy use casu a architektury přes implementaci a evaluaci po cloudové nasazení: extrakce dokumentů a RAG, strukturované LLM výstupy s deterministickou validací, agentní asistenti nad Azure OpenAI / AI Foundry a Azure AI Agents, golden datasety a akceptační/výkonnostní testy, FastAPI služby a CI/CD do Azure Container Apps s Key Vaultem a Log Analytics. Stavím také MCP integrace, přes které AI coding asistenti pracují přímo s týmovými nástroji. Nejsilnější jsem tam, kde AI musí být spolehlivá, testovatelná a zapojená do skutečných firemních procesů, a jsem otevřený B2B / kontraktové spolupráci v GenAI engineeringu, AI solution architecture a produkčním nasazení AI.",
+    "about.p1": "V ABB jsem byl povýšen na GenAI Architect. Odpovídám za architekturu enterprise GenAI řešení, technickou strategii, vedení inženýrů, governance, evaluaci a provoz na Azure. Propojuji RAG, agenty, MCP a deterministickou validaci s doménovými požadavky a optimalizací nákladů a výkonu.",
     "about.p2": "Předtím jsem tři roky pracoval jako freelance backend a datový inženýr a dodával B2B přímo do prostředí klientů z energetiky, telekomunikací a výroby (DTSE, Landis+Gyr, Vendavo); ještě dřív jsem stavěl systémy pro energetický management a analytiku v Siemensu a ABB. Kořeny mám v energetice: osm let v teplárenské distribuční společnosti, naposledy jako technický zástupce s týmem přes patnáct lidí, mě naučilo, co znamená spolehlivý provoz. Dohromady víc než patnáct let v průmyslovém softwaru, datech, cloudu a energetice.",
-    "about.p3": "Mimo práci vedu Tojin Games, jednočlennou technickou laboratoř s živými produkty v prohlížeči, veřejnými YouTube demy a projekty před vydáním. Živý vědecký software na Google Cloud Run teď zahrnuje Gravity 3D, Orbit, Ion Drive, Starforge, MyZoo, My Garden, Reactor Operator a Quantum. Jednota kombinuje lokální LLM agenty stratéga, diplomata a flotily s deterministickou validací a pgvector pamětí; taktický doplněk už běží živě, zatímco hlavní 4X a online verze pokračují ve vývoji. Tojin Forge je můj lokální coding agent pro více repozitářů, nově propojený s Tojin Observerem pro vizuální důkazy a navádění v aplikacích. Tojin Video Generator řeší lokální storyboard-to-video workflow nad Ollamou a ComfyUI. Webové hry sdílejí mou vlastní autentizační službu ve FastAPI s Patreon OAuth 2.0, jednorázovými kódy a krátkodobými RS256 JWT. Služby běží na Cloud Run se Secret Managerem a Terraformem.",
+    "about.p3": "Mimo práci vedu Tojin Games, jednočlennou technickou laboratoř s živými produkty v prohlížeči, veřejnými YouTube demy a projekty před vydáním. Živý vědecký software na Google Cloud Run teď zahrnuje Gravity 3D, Orbit, Ion Drive, Starforge, MyZoo, My Garden, Reactor Operator a Quantum. Jednota kombinuje lokální LLM agenty stratéga, diplomata a flotily s deterministickou validací a pgvector pamětí; taktický doplněk už běží živě, zatímco hlavní 4X a online verze pokračují ve vývoji. Tojin Forge je můj lokální coding agent pro více repozitářů, nově propojený s Tojin Observerem pro vizuální důkazy a navádění v aplikacích. Tojin Video Generator řeší lokální storyboard-to-video workflow nad Ollamou a ComfyUI. Webové hry sdílejí mou vlastní autentizační službu ve FastAPI s Patreon OAuth 2.0, jednorázovými kódy a krátkodobými RS256 JWT. Služby běží na Cloud Run se Secret Managerem a Terraformem. Vlastní výzkum a vývoj zahrnuje také lokální engineering agenty s deterministickými kontrolami, sběr důkazů z běhu aplikací (záznam okna, telemetrie a strukturované reporty) a experimentální LoRA fine-tuning obrazových modelů s přípravou datasetů, lokálním popisem snímků, reprodukovatelnou evaluací a lidským schválením.",
 
     "skills.title": "Dovednosti",
     "skills.lead": "S čím pracuji dnes a s čím jsem pracoval dřív.",
@@ -318,9 +318,16 @@ window.DATA = {
   experience: [
     {
       company: "ABB s.r.o.",
-      role: { en: "Senior GenAI Application Engineer", cs: "Senior GenAI Application Engineer" },
-      period: { en: "Sep 2025 – present", cs: "září 2025 – dosud" },
+      role: { en: "GenAI Architect", cs: "GenAI Architect" },
+      period: { en: "Current role (promoted)", cs: "Aktuální pozice (povýšení)" },
       current: true,
+      bullets: { en: ["Own end-to-end GenAI architecture, technical strategy, technology roadmaps and reusable design patterns for industrial engineering workflows.","Architect RAG, document intelligence, LLM agents, structured outputs and deterministic validation; define evaluation frameworks, golden datasets and hallucination mitigation.","Design secure, scalable Azure cloud solutions; define governance, data protection, access management, responsible AI, LLMOps, CI/CD and observability standards.","Lead technical decisions, mentor engineers, review architecture and code, and manage technical debt; partner with business stakeholders and domain experts.","Evaluate emerging models and frameworks and optimise LLM consumption, infrastructure cost, latency, throughput and reliability."], cs: ["Odpovídám za end-to-end GenAI architekturu, technickou strategii, technologické roadmapy a znovupoužitelné návrhové vzory pro průmyslové workflow.","Navrhuji RAG, zpracování dokumentů, LLM agenty, strukturované výstupy a deterministickou validaci; definuji evaluaci, golden datasety a omezení halucinací.","Navrhuji bezpečná a škálovatelná řešení na Azure; definuji governance, ochranu dat, řízení přístupu, responsible AI, LLMOps, CI/CD a observabilitu.","Vedu technická rozhodnutí, mentoruji inženýry, provádím revize architektury a kódu, řídím technický dluh a spolupracuji s byznysem a doménovými experty.","Vyhodnocuji nové modely a frameworky a optimalizuji spotřebu LLM, náklady infrastruktury, latenci, propustnost a spolehlivost."] },
+      stack: "Azure AI · RAG · Agents · MCP · LLMOps · Architecture · Governance",
+    },
+    {
+      company: "ABB s.r.o.",
+      role: { en: "Senior GenAI Application Engineer", cs: "Senior GenAI Application Engineer" },
+      period: { en: "Sep 2025 – promotion", cs: "září 2025 – povýšení" },
       bullets: {
         en: [
           "Design and build production GenAI solutions for industrial engineering workflows, from use-case analysis and architecture through implementation, evaluation and cloud delivery.",
