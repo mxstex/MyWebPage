@@ -15,17 +15,6 @@ window.SITE = {
   cv: "cv/Michal_Stepan_CV.pdf",
   location: { en: "Sviadnov, Czechia", cs: "Sviadnov, Česko" },
   links: {
-    gravityWeb3d: "https://gravity3d-tgz74cquha-ez.a.run.app/",
-    orbitWeb: "https://orbit-prod-rzfajcvujq-ew.a.run.app",
-    starforgeWeb: "https://starforge-4zrmoo7y3a-ez.a.run.app",
-    myzooWeb: "https://myzoo-euwit6q25a-ez.a.run.app",
-    mygardenWeb: "https://mygarden-fmrk7xquua-ez.a.run.app",
-    iondriveWeb: "https://iondrive-5exha2swwa-ez.a.run.app",
-    quantumWeb: "https://quantum-270355464245.europe-west4.run.app",
-    jednotaTacticsWeb: "https://jednota-tactics-sbscj7hvza-ez.a.run.app",
-    reactorWeb: "https://reactor-operator-harszncioq-ez.a.run.app",
-    fusionWeb: "https://fusion-54y2laymuq-ez.a.run.app",
-    play3d: "",
   },
   videos: [
     { id: "eAgsoRVX1lw", title: { en: "Gravity 3D trailer: it never has to touch", cs: "Trailer Gravity 3D: nikdy se nemusí dotknout" } },
@@ -90,7 +79,7 @@ window.T = {
     "about.fact4.s": "Live products, public demos and pre-release engineering: agents, simulations, cloud",
     "about.p1": "Promoted to GenAI Architect at ABB, I own enterprise GenAI solution architecture, technical strategy, engineering leadership, governance, evaluation and Azure delivery. I combine RAG, agents, MCP and deterministic validation with domain requirements, cost and performance optimisation.",
     "about.p2": "Before that I spent three years as a freelance backend and data engineer delivering B2B directly into client environments in energy, telecom and manufacturing (DTSE, Landis+Gyr, Vendavo), and earlier built energy-management and analytics systems at Siemens and ABB. My roots are in power engineering: eight years at a district heating utility, the last ones as technical deputy leading more than fifteen people, taught me what production reliability actually means. Altogether more than fifteen years across industrial software, data, cloud and energy.",
-    "about.p3": "Outside work I run Tojin Games, a one-person engineering lab with live browser products, public YouTube demos and pre-release projects. Live science software on Google Cloud Run now includes Gravity 3D, Orbit, Ion Drive, Starforge, MyZoo, My Garden, Reactor Operator and Quantum. Jednota combines local LLM strategist, diplomat and fleet agents with deterministic validation and pgvector memory; its tactical companion is live while the core 4X and online versions continue in development. Tojin Forge is my local multi-repository coding agent, now paired with Tojin Observer for visual evidence and application guidance. Tojin Video Generator handles local storyboard-to-video workflows with Ollama and ComfyUI. The browser games share my own FastAPI authentication service with Patreon OAuth 2.0, one-time codes and short-lived RS256 JWTs. Services run on Cloud Run with Secret Manager and Terraform. Independent R&D also includes local-first engineering agents with deterministic guardrails, runtime evidence capture (window recording, telemetry and structured issue reports), and experimental image-model LoRA fine-tuning with dataset preparation, local vision captioning, reproducible evaluation and human approval.",
+    "about.p3": "Outside work I run Tojin Games, a one-person engineering lab with live browser products, public YouTube demos and pre-release projects. Science software developed and deployed on Google Cloud Run includes Gravity 3D, Orbit, Ion Drive, Starforge, MyZoo, My Garden, Reactor Operator and Quantum. Jednota combines local LLM strategist, diplomat and fleet agents with deterministic validation and pgvector memory; its tactical companion has been deployed while the core 4X and online versions continue in development. Tojin Forge is my local multi-repository coding agent, now paired with Tojin Observer for visual evidence and application guidance. Tojin Video Generator handles local storyboard-to-video workflows with Ollama and ComfyUI. The browser games share my own FastAPI authentication service with Patreon OAuth 2.0, one-time codes and short-lived RS256 JWTs. Services run on Cloud Run with Secret Manager and Terraform. Independent R&D also includes local-first engineering agents with deterministic guardrails, runtime evidence capture (window recording, telemetry and structured issue reports), and experimental image-model LoRA fine-tuning with dataset preparation, local vision captioning, reproducible evaluation and human approval.",
 
     "skills.title": "Skills",
     "skills.lead": "What I work with today, and what I have worked with before.",
@@ -107,7 +96,7 @@ window.T = {
     "gravity.soon": "Coming soon to Google Play",
 
     "projects.title": "Other projects",
-    "projects.lead": "Live browser products, public YouTube demos and pre-release engineering projects that share ideas with the day job: agents, local models, numerical simulation and generated media. The code is private; live builds and videos are public. In the browser games the opening is free and Patreon supporters unlock the rest.",
+    "projects.lead": "Independent engineering portfolio: agents, local models, numerical simulations and generated media. Watch project demonstrations on YouTube; game server availability is not guaranteed.",
 
     "rag.title": "LLM applications in practice",
     "rag.lead": "Six things I have learned building LLM applications and agents, at work and in my own games.",
@@ -218,7 +207,7 @@ window.T = {
     "about.fact4.s": "Živé produkty, veřejná dema a projekty před vydáním: agenti, simulace, cloud",
     "about.p1": "V ABB jsem byl povýšen na GenAI Architect. Odpovídám za architekturu enterprise GenAI řešení, technickou strategii, vedení inženýrů, governance, evaluaci a provoz na Azure. Propojuji RAG, agenty, MCP a deterministickou validaci s doménovými požadavky a optimalizací nákladů a výkonu.",
     "about.p2": "Předtím jsem tři roky pracoval jako freelance backend a datový inženýr a dodával B2B přímo do prostředí klientů z energetiky, telekomunikací a výroby (DTSE, Landis+Gyr, Vendavo); ještě dřív jsem stavěl systémy pro energetický management a analytiku v Siemensu a ABB. Kořeny mám v energetice: osm let v teplárenské distribuční společnosti, naposledy jako technický zástupce s týmem přes patnáct lidí, mě naučilo, co znamená spolehlivý provoz. Dohromady víc než patnáct let v průmyslovém softwaru, datech, cloudu a energetice.",
-    "about.p3": "Mimo práci vedu Tojin Games, jednočlennou technickou laboratoř s živými produkty v prohlížeči, veřejnými YouTube demy a projekty před vydáním. Živý vědecký software na Google Cloud Run teď zahrnuje Gravity 3D, Orbit, Ion Drive, Starforge, MyZoo, My Garden, Reactor Operator a Quantum. Jednota kombinuje lokální LLM agenty stratéga, diplomata a flotily s deterministickou validací a pgvector pamětí; taktický doplněk už běží živě, zatímco hlavní 4X a online verze pokračují ve vývoji. Tojin Forge je můj lokální coding agent pro více repozitářů, nově propojený s Tojin Observerem pro vizuální důkazy a navádění v aplikacích. Tojin Video Generator řeší lokální storyboard-to-video workflow nad Ollamou a ComfyUI. Webové hry sdílejí mou vlastní autentizační službu ve FastAPI s Patreon OAuth 2.0, jednorázovými kódy a krátkodobými RS256 JWT. Služby běží na Cloud Run se Secret Managerem a Terraformem. Vlastní výzkum a vývoj zahrnuje také lokální engineering agenty s deterministickými kontrolami, sběr důkazů z běhu aplikací (záznam okna, telemetrie a strukturované reporty) a experimentální LoRA fine-tuning obrazových modelů s přípravou datasetů, lokálním popisem snímků, reprodukovatelnou evaluací a lidským schválením.",
+    "about.p3": "Mimo práci vedu Tojin Games, jednočlennou technickou laboratoř s živými produkty v prohlížeči, veřejnými YouTube demy a projekty před vydáním. Vědecký software vyvíjený a nasazovaný na Google Cloud Run zahrnuje Gravity 3D, Orbit, Ion Drive, Starforge, MyZoo, My Garden, Reactor Operator a Quantum. Jednota kombinuje lokální LLM agenty stratéga, diplomata a flotily s deterministickou validací a pgvector pamětí; taktický doplněk byl nasazen, zatímco hlavní 4X a online verze pokračují ve vývoji. Tojin Forge je můj lokální coding agent pro více repozitářů, nově propojený s Tojin Observerem pro vizuální důkazy a navádění v aplikacích. Tojin Video Generator řeší lokální storyboard-to-video workflow nad Ollamou a ComfyUI. Webové hry sdílejí mou vlastní autentizační službu ve FastAPI s Patreon OAuth 2.0, jednorázovými kódy a krátkodobými RS256 JWT. Služby běží na Cloud Run se Secret Managerem a Terraformem. Vlastní výzkum a vývoj zahrnuje také lokální engineering agenty s deterministickými kontrolami, sběr důkazů z běhu aplikací (záznam okna, telemetrie a strukturované reporty) a experimentální LoRA fine-tuning obrazových modelů s přípravou datasetů, lokálním popisem snímků, reprodukovatelnou evaluací a lidským schválením.",
 
     "skills.title": "Dovednosti",
     "skills.lead": "S čím pracuji dnes a s čím jsem pracoval dřív.",
@@ -235,7 +224,7 @@ window.T = {
     "gravity.soon": "Brzy na Google Play",
 
     "projects.title": "Další projekty",
-    "projects.lead": "Živé produkty v prohlížeči, veřejná YouTube dema a projekty před vydáním, které sdílejí nápady s prací: agenti, lokální modely, numerické simulace a generovaná média. Kód je soukromý; živé verze a videa jsou veřejné. V prohlížečových hrách je začátek zdarma a zbytek odemknou podporovatelé na Patreonu.",
+    "projects.lead": "Portfolio vlastních projektů: agenti, lokální modely, numerické simulace a generovaná média. Ukázky najdete na YouTube; dostupnost herních serverů není garantována.",
 
     "rag.title": "LLM aplikace v praxi",
     "rag.lead": "Šest věcí, které jsem se naučil při stavbě LLM aplikací a agentů, v práci i ve svých hrách.",
@@ -436,7 +425,7 @@ window.DATA = {
         cs: "Python, NiceGUI a jeden HTML5 canvas. Perspektivní projekce je padesát řádků matematiky, bez WebGL. Simulace běží v prohlížeči, v JavaScriptové kopii pythonového enginu, kterou testy drží bitově shodnou, a server každou výhru před započtením přehraje. Jednadvacet levelů včetně dvou misí Voyageru a skutečné Sluneční soustavy z elementů JPL: otočte kameru, miřte v rovině ekliptiky a sledujte, jak se mřížka prohne do skutečného gravitačního potenciálu. Běží na Google Cloud Run, nasazeno přes Terraform.",
       },
       links: [
-        { label: { en: "Play in the browser", cs: "Hrát v prohlížeči" }, url: "links.gravityWeb3d", primary: true },
+        { label: { en: "Watch video", cs: "Přehrát video" }, url: "https://www.youtube.com/watch?v=eAgsoRVX1lw", primary: true },
       ],
     },
     {
@@ -449,7 +438,7 @@ window.DATA = {
         cs: "3D hra v telefonu: jeden prst míří, dva prsty otáčejí kameru a přibližují. Deset kapitol příběhu a třináct volných scén včetně žebříku Jupiterových měsíců a pohyblivé mezery v Saturnově prstenci. Golden-trace test ověřuje, že Kotlin engine letí po stejných drahách jako ten v Pythonu.",
       },
       links: [
-        { label: { en: "Google Play", cs: "Google Play" }, url: "links.play3d", primary: true, soon: true },
+        { label: { en: "Watch video", cs: "Přehrát video" }, url: "https://www.youtube.com/watch?v=LkZCKLGDsPg", primary: true },
       ],
     },
   ],
@@ -474,8 +463,7 @@ window.DATA = {
         cs: "Galaktická 4X strategie v duchu klasik z 90. let. Z hlubin vesmíru přichází invaze a žádná rasa ji sama nezastaví: sjednoťte galaxii diplomacií nebo dobytím, pak zničte invazní flotilu a osvoboďte obsazené systémy. Stratég každé říše, každý diplomatický vyslanec i každý admirál flotily je agent na lokálním LLM přes Ollamu. Deterministická pravidla každé rozhodnutí ověří, než se projeví; v měřené kampani pěti říší přijala 93 z 93 strategických, 80 z 88 diplomatických a 79 z 86 taktických rozhodnutí. Agenti si pamatují minulé hry přes pgvector úložiště kronik a zaznamenaná rozhodnutí umožňují přehrát hru bez modelu. Přes 80 000 řádků Pythonu a 1 400 testů. Hlavní 4X hra zůstává v aktivním vývoji. Ve vývoji je i trvalá online verze nad FastAPI, PostgreSQL a Vue 3. Samostatný taktický doplněk Jednota: Tactics už má živý build na Cloud Run; novější lokální pravidla přidávají semi-realtime bitvy flotil, poškození subsystémů, boarding/raid akce a odolnější flotilu vetřelců a teprve čekají na nasazení.",
       },
       links: [
-        { label: { en: "Play Jednota: Tactics", cs: "Hrát Jednota: Tactics" }, url: "links.jednotaTacticsWeb", primary: true },
-        { label: { en: "Battle video", cs: "Video z bitvy" }, url: "https://www.youtube.com/watch?v=0FKwCZZLfEc" },
+        { label: { en: "Watch video", cs: "Přehrát video" }, url: "https://www.youtube.com/watch?v=0FKwCZZLfEc", primary: true },
         { label: { en: "Soundtrack", cs: "Soundtrack" }, url: "https://www.youtube.com/watch?v=Dmcpzly1iZg" },
       ],
     },
@@ -489,8 +477,7 @@ window.DATA = {
         cs: "Změníte dráhu a dráha vás tam dovede. Setkání, dokování a přelety k Měsíci, Jupiteru a Saturnu ve skutečné Sluneční soustavě ve skutečném měřítku, s dvanácti loděmi včetně NASA modelů Apolla, Sojuzu a Gemini. Keplerova rovnice, navazující kuželosečky, konečné zážehy i šest shaderových programů ve WebGL2 jsou ručně psané, bez enginu. Každá z 23 misí je ověřená skutečným proletěním, kontrolou, že nečinnost selže, a opakovaným letem s chybami v čase a tahu. První dějství je zdarma, zbytek odemkne Patreon.",
       },
       links: [
-        { label: { en: "Play in the browser", cs: "Hrát v prohlížeči" }, url: "links.orbitWeb", primary: true },
-        { label: { en: "Video", cs: "Video" }, url: "https://www.youtube.com/watch?v=CAu629pTp_4" },
+        { label: { en: "Watch video", cs: "Přehrát video" }, url: "https://www.youtube.com/watch?v=CAu629pTp_4", primary: true },
       ],
     },
     {
@@ -503,8 +490,7 @@ window.DATA = {
         cs: "Proveďte jednu loď Sluneční soustavou na newtonovské N-body gravitaci a protněte předepsaný výstupní koridor tak rychle, jak fyzika dovolí. Iontové motory, jejichž účinnost vychází z ionizační energie paliva, jaderný tepelný raketový motor s výtokovou rychlostí danou teplotou komory, vrstvené atmosféry, ze kterých se dá nabírat palivo, adaptivní integrátor 8. řádu a elementy planet z JPL, vše ručně psané bez fyzikální knihovny. Sedm kapitol od spirály z oběžné dráhy Země po Proxima Window, každou ověřuje verifikátor misí. První tři kapitoly jsou zdarma, zbytek odemkne Patreon.",
       },
       links: [
-        { label: { en: "Play in the browser", cs: "Hrát v prohlížeči" }, url: "links.iondriveWeb", primary: true },
-        { label: { en: "Trailer", cs: "Trailer" }, url: "https://www.youtube.com/watch?v=EhqMRiwYiRc" },
+        { label: { en: "Watch video", cs: "Přehrát video" }, url: "https://www.youtube.com/watch?v=EhqMRiwYiRc", primary: true },
       ],
     },
     {
@@ -517,8 +503,7 @@ window.DATA = {
         cs: "Výukový simulátor hraný z velína: sedm reaktorů a dvacet scénářů, od VVER-440 a rychlého reaktoru BN-600 přes Generaci IV (BREST-OD-300, TMSR-LF1, HTR-PM) po palivový cyklus s BN-800 a xenonové oscilace ve VVER-1000. Lekce: regulační tyče nenastavují výkon, nastavují reaktivitu; reaktivita určuje rychlost změny a výkon je až důsledek. Bodová kinetika se šesti skupinami zpožděných neutronů, dvouuzlový tepelný model, jód a xenon, zbytkové teplo, Fuchsův–Nordheimův exkurz nad okamžitou kritičností, ochrany a automatický regulátor, opřené o mou bakalářskou práci o aktivních zónách rychlých reaktorů. 46 fyzikálních a 32 výukových testů; na YouTube je návod a devítidílný seriál Reactor Physics. Vše výukové je zdarma, volnou hru odemkne Patreon.",
       },
       links: [
-        { label: { en: "Play in the browser", cs: "Hrát v prohlížeči" }, url: "links.reactorWeb", primary: true },
-        { label: { en: "Video", cs: "Video" }, url: "https://www.youtube.com/watch?v=RKAmdtokFzg" },
+        { label: { en: "Watch video", cs: "Přehrát video" }, url: "https://www.youtube.com/watch?v=RKAmdtokFzg", primary: true },
         { label: { en: "Reactor Physics series", cs: "Seriál Reactor Physics" }, url: "https://www.youtube.com/watch?v=eGf_PoVpOo8" },
       ],
     },
@@ -532,7 +517,7 @@ window.DATA = {
         cs: "Udržte plazma magnety: zvolte cívky, proud, poloměr a náklon, vystřelte a z diagnostiky Langmuirových sond vyčtěte, co se stalo. Magnetické pole z Biot–Savartova zákona, trasování siločar s Poincarého řezy, profil q(r) a 0-D energetická bilance, kalibrované podle mého vlastního výzkumu na tokamaku CASTOR, s předvolbami pro CASTOR, COMPASS, ITER a Wendelstein 7-X. Jedenáct scénářů od rovné trubice a magnetické láhve přes tokamak a stelarátor po otevřený výzkumný problém: kam odvést teplo, které z plazmatu uniká.",
       },
       links: [
-        { label: { en: "Play in the browser", cs: "Hrát v prohlížeči" }, url: "links.fusionWeb", primary: true },
+        { label: { en: "Find videos on YouTube", cs: "Najít videa na YouTube" }, url: "https://www.youtube.com/@tojin111/search?query=Fusion", primary: true },
       ],
     },
     {
@@ -545,7 +530,7 @@ window.DATA = {
         cs: "Připravte vlnový balík a nechte rozhodnout Schrödingerovu rovnici. Osm scén, od dvojštěrbiny s detektorem dráhy a dvojštěrbiny v čase přes tunelování a relace neurčitosti po trhání struny, identické atomy na děliči svazku a otevřenou otázku, jak dlouho tunelování trvá. Integrátor split-step Fourier je ručně psaný bez kvantové knihovny a testy ho porovnávají s analytickými řešeními. Nově běží živě na Cloud Run.",
       },
       links: [
-        { label: { en: "Play in the browser", cs: "Hrát v prohlížeči" }, url: "links.quantumWeb", primary: true },
+        { label: { en: "Find videos on YouTube", cs: "Najít videa na YouTube" }, url: "https://www.youtube.com/@tojin111/search?query=Quantum", primary: true },
       ],
     },
     {
@@ -557,7 +542,7 @@ window.DATA = {
         en: "Build the Standard Model from measured evidence: ten chapters and an epilogue, fifteen experiment modes, guided setups, detector and analysis views, explicit hypotheses and a persistent research notebook, with twelve photorealistic laboratory backgrounds generated locally in ComfyUI. Browser tests play the complete campaign, and persistence and Docker validation are done; the public video and cloud release is still in progress.",
         cs: "Poskládejte Standardní model z naměřených důkazů: deset kapitol a epilog, patnáct experimentálních režimů, vedené sestavy, pohledy detektoru a analýzy, explicitní hypotézy a trvalý výzkumný zápisník, s dvanácti fotorealistickými pozadími laboratoří generovanými lokálně v ComfyUI. Testy v prohlížeči projdou celou kampaň a validace persistence a Dockeru je hotová; veřejné video a cloudové vydání se teprve chystají.",
       },
-      links: [],
+      links: [{ label: { en: "Find videos on YouTube", cs: "Najít videa na YouTube" }, url: "https://www.youtube.com/@tojin111/search?query=Particle%20Forge", primary: true }],
     },
     {
       name: "Starforge",
@@ -569,8 +554,7 @@ window.DATA = {
         cs: "Od jediné orbitální stanice po těžbu na Merkuru a první kolektor Dysonova roje, ve skutečných jednotkách: joulech, wattech, kilogramech. Deset skriptovaných botů dokazuje, že se ekonomika dá dohrát, osm hodin offline postupu se spočítá analyticky zhruba za milisekundu a verzované savy jdou s přihlášeným hráčem mezi zařízeními. První kapitola je zdarma, zbytek odemkne Patreon.",
       },
       links: [
-        { label: { en: "Play in the browser", cs: "Hrát v prohlížeči" }, url: "links.starforgeWeb", primary: true },
-        { label: { en: "Trailer", cs: "Trailer" }, url: "https://www.youtube.com/watch?v=z9QhHmhaYA0" },
+        { label: { en: "Watch video", cs: "Přehrát video" }, url: "https://www.youtube.com/watch?v=z9QhHmhaYA0", primary: true },
       ],
     },
     {
@@ -583,8 +567,7 @@ window.DATA = {
         cs: "Od jednoho výběhu po institut pro divokou přírodu. Zvířata mají jména a povahy a jejich pohoda vychází ze skutečných příčin, ne z ukazatele. Až osm hodin offline simulace, bot, který hru dohraje na pět hvězd, a art i animace generované lokálně přes Flux a Wan 2.2. První kapitola je zdarma, zbytek odemkne Patreon.",
       },
       links: [
-        { label: { en: "Play in the browser", cs: "Hrát v prohlížeči" }, url: "links.myzooWeb", primary: true },
-        { label: { en: "Trailer", cs: "Trailer" }, url: "https://www.youtube.com/watch?v=N7I-aePNBMw" },
+        { label: { en: "Watch video", cs: "Přehrát video" }, url: "https://www.youtube.com/watch?v=N7I-aePNBMw", primary: true },
       ],
     },
     {
@@ -597,8 +580,7 @@ window.DATA = {
         cs: "Začnete péčí o jednoho šneka a v pěti fázích vypěstujete soběstačnou zahradu: půda, škůdci a predátoři, opylovači. Zahrada žije, i když jste pryč, a inspektor vysvětlí, odkud se bere každé číslo. Boti se čtyřmi styly hry a 800 simulovaných her testují vyváženost. První dvě fáze jsou zdarma, zbytek odemkne Patreon.",
       },
       links: [
-        { label: { en: "Play in the browser", cs: "Hrát v prohlížeči" }, url: "links.mygardenWeb", primary: true },
-        { label: { en: "Video", cs: "Video" }, url: "https://www.youtube.com/watch?v=6L86hMXRAcg" },
+        { label: { en: "Watch video", cs: "Přehrát video" }, url: "https://www.youtube.com/watch?v=6L86hMXRAcg", primary: true },
       ],
     },
     {
